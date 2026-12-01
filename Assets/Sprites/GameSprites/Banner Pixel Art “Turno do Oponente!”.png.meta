@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: dd6e685936002464a8f7c05111fef897
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7065035072531866082
+    second: "Banner Pixel Art \u201CTurno do Oponente!\u201D_0"
+  - first:
+      213: -3420960951314915215
+    second: "Banner Pixel Art \u201CTurno do Oponente!\u201D_1"
+  - first:
+      213: -5737055619534038204
+    second: "Banner Pixel Art \u201CTurno do Oponente!\u201D_2"
+  - first:
+      213: 6925115402973533655
+    second: "Banner Pixel Art \u201CTurno do Oponente!\u201D_3"
+  - first:
+      213: 1587880228781985899
+    second: "Banner Pixel Art \u201CTurno do Oponente!\u201D_4"
+  - first:
+      213: 8732593094574717840
+    second: "Banner Pixel Art \u201CTurno do Oponente!\u201D_5"
+  - first:
+      213: -2041746296316604892
+    second: "Banner Pixel Art \u201CTurno do Oponente!\u201D_6"
+  - first:
+      213: 5662206294183768646
+    second: "Banner Pixel Art \u201CTurno do Oponente!\u201D_7"
+  - first:
+      213: 5875422410159525628
+    second: "Banner Pixel Art \u201CTurno do Oponente!\u201D_8"
+  - first:
+      213: -3581324655293177414
+    second: "Banner Pixel Art \u201CTurno do Oponente!\u201D_9"
+  - first:
+      213: 5971147174558624974
+    second: "Banner Pixel Art \u201CTurno do Oponente!\u201D_10"
+  - first:
+      213: 7069405462718566491
+    second: "Banner Pixel Art \u201CTurno do Oponente!\u201D_11"
+  - first:
+      213: -3417600341753811959
+    second: "Banner Pixel Art \u201CTurno do Oponente!\u201D_12"
+  - first:
+      213: 6596582612174644927
+    second: "Banner Pixel Art \u201CTurno do Oponente!\u201D_13"
+  - first:
+      213: -969099999495140206
+    second: "Banner Pixel Art \u201CTurno do Oponente!\u201D_14"
+  - first:
+      213: 9156165481593402187
+    second: "Banner Pixel Art \u201CTurno do Oponente!\u201D_15"
+  - first:
+      213: 485133049911265346
+    second: "Banner Pixel Art \u201CTurno do Oponente!\u201D_16"
+  - first:
+      213: -460715086210785165
+    second: "Banner Pixel Art \u201CTurno do Oponente!\u201D_17"
+  - first:
+      213: 7326017535279815590
+    second: "Banner Pixel Art \u201CTurno do Oponente!\u201D_18"
+  - first:
+      213: 3115866956144199063
+    second: "Banner Pixel Art \u201CTurno do Oponente!\u201D_19"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Banner Pixel Art \u201CTurno do Oponente!\u201D_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 70
+        width: 1983
+        height: 701
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1edf00a804f3fd90800000000000000
+      internalID: -7065035072531866082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner Pixel Art \u201CTurno do Oponente!\u201D_1"
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 660
+        width: 132
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170646ac32e4680d0800000000000000
+      internalID: -3420960951314915215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner Pixel Art \u201CTurno do Oponente!\u201D_2"
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 660
+        width: 127
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44bd30d6f42e160b0800000000000000
+      internalID: -5737055619534038204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner Pixel Art \u201CTurno do Oponente!\u201D_3"
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 106
+        width: 127
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d5d2d6a4c3fa1060800000000000000
+      internalID: 6925115402973533655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner Pixel Art \u201CTurno do Oponente!\u201D_4"
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 201
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b609a66b7a8490610800000000000000
+      internalID: 1587880228781985899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner Pixel Art \u201CTurno do Oponente!\u201D_5"
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 29
+        width: 177
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09bb72af627603970800000000000000
+      internalID: 8732593094574717840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner Pixel Art \u201CTurno do Oponente!\u201D_6"
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 141
+        width: 105
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e4496af824aa3e0800000000000000
+      internalID: -2041746296316604892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner Pixel Art \u201CTurno do Oponente!\u201D_7"
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 159
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642fdc9ff92349e40800000000000000
+      internalID: 5662206294183768646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner Pixel Art \u201CTurno do Oponente!\u201D_8"
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 169
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe8dee7d81b98150800000000000000
+      internalID: 5875422410159525628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner Pixel Art \u201CTurno do Oponente!\u201D_9"
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 143
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1e6ef53349c4ec0800000000000000
+      internalID: -3581324655293177414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner Pixel Art \u201CTurno do Oponente!\u201D_10"
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 30
+        width: 150
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecce42108b6cdd250800000000000000
+      internalID: 5971147174558624974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner Pixel Art \u201CTurno do Oponente!\u201D_11"
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 47
+        width: 100
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50db8220d29b1260800000000000000
+      internalID: 7069405462718566491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner Pixel Art \u201CTurno do Oponente!\u201D_12"
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 120
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ca28da89e3290d0800000000000000
+      internalID: -3417600341753811959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner Pixel Art \u201CTurno do Oponente!\u201D_13"
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 116
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb620328fe4cb8b50800000000000000
+      internalID: 6596582612174644927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner Pixel Art \u201CTurno do Oponente!\u201D_14"
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 116
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29cc24a5fa01d82f0800000000000000
+      internalID: -969099999495140206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner Pixel Art \u201CTurno do Oponente!\u201D_15"
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 128
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43711b7efb311f70800000000000000
+      internalID: 9156165481593402187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner Pixel Art \u201CTurno do Oponente!\u201D_16"
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 128
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24843c440f98bb600800000000000000
+      internalID: 485133049911265346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner Pixel Art \u201CTurno do Oponente!\u201D_17"
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 104
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3702ebfe1163b99f0800000000000000
+      internalID: -460715086210785165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner Pixel Art \u201CTurno do Oponente!\u201D_18"
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 92
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6abd2a8222e3ba560800000000000000
+      internalID: 7326017535279815590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner Pixel Art \u201CTurno do Oponente!\u201D_19"
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 64
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7954a50fc78cd3b20800000000000000
+      internalID: 3115866956144199063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Banner Pixel Art \u201CTurno do Oponente!\u201D_0": -7065035072531866082
+      "Banner Pixel Art \u201CTurno do Oponente!\u201D_1": -3420960951314915215
+      "Banner Pixel Art \u201CTurno do Oponente!\u201D_10": 5971147174558624974
+      "Banner Pixel Art \u201CTurno do Oponente!\u201D_11": 7069405462718566491
+      "Banner Pixel Art \u201CTurno do Oponente!\u201D_12": -3417600341753811959
+      "Banner Pixel Art \u201CTurno do Oponente!\u201D_13": 6596582612174644927
+      "Banner Pixel Art \u201CTurno do Oponente!\u201D_14": -969099999495140206
+      "Banner Pixel Art \u201CTurno do Oponente!\u201D_15": 9156165481593402187
+      "Banner Pixel Art \u201CTurno do Oponente!\u201D_16": 485133049911265346
+      "Banner Pixel Art \u201CTurno do Oponente!\u201D_17": -460715086210785165
+      "Banner Pixel Art \u201CTurno do Oponente!\u201D_18": 7326017535279815590
+      "Banner Pixel Art \u201CTurno do Oponente!\u201D_19": 3115866956144199063
+      "Banner Pixel Art \u201CTurno do Oponente!\u201D_2": -5737055619534038204
+      "Banner Pixel Art \u201CTurno do Oponente!\u201D_3": 6925115402973533655
+      "Banner Pixel Art \u201CTurno do Oponente!\u201D_4": 1587880228781985899
+      "Banner Pixel Art \u201CTurno do Oponente!\u201D_5": 8732593094574717840
+      "Banner Pixel Art \u201CTurno do Oponente!\u201D_6": -2041746296316604892
+      "Banner Pixel Art \u201CTurno do Oponente!\u201D_7": 5662206294183768646
+      "Banner Pixel Art \u201CTurno do Oponente!\u201D_8": 5875422410159525628
+      "Banner Pixel Art \u201CTurno do Oponente!\u201D_9": -3581324655293177414
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

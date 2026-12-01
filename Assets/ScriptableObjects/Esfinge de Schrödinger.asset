@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81ab250031d3e504691b1b8643aceacc, type: 3}
+  m_Name: "Esfinge de Schr\xF6dinger"
+  m_EditorClassIdentifier: Assembly-CSharp::Nekomancia.Data.CardData
+  cardId: esfinge
+  cardName: "Esfinge de Schr\xF6dinger"
+  efeitoDescricao: "Espreitar: jogue uma moeda \u2014 Cara: fica imune a ataques
+    e feiti\xE7os at\xE9 seu pr\xF3ximo turno. Coroa: compra 1 carta"
+  tipo: 0
+  deckOrigem: 1
+  atk: 2
+  def: 3
+  hp: 7
+  custoCompraMP: 0
+  arte: {fileID: 21300000, guid: 07bb56810f72294439161f846cc3c8b5, type: 3}

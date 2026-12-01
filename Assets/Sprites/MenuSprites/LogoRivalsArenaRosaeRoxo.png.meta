@@ -1,0 +1,364 @@
+fileFormatVersion: 2
+guid: 8c961e9ceba487b46bcbb979298b6790
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -23635833724752101
+    second: LogoRivalsArenaRosaeRoxo_0
+  - first:
+      213: 9016812749269922152
+    second: LogoRivalsArenaRosaeRoxo_1
+  - first:
+      213: -7327365209640676066
+    second: LogoRivalsArenaRosaeRoxo_2
+  - first:
+      213: 4349594106209616172
+    second: LogoRivalsArenaRosaeRoxo_3
+  - first:
+      213: -5447628105924455832
+    second: LogoRivalsArenaRosaeRoxo_4
+  - first:
+      213: 7744679068871676019
+    second: LogoRivalsArenaRosaeRoxo_5
+  - first:
+      213: -3515600326624237034
+    second: LogoRivalsArenaRosaeRoxo_6
+  - first:
+      213: 6845523826468495984
+    second: LogoRivalsArenaRosaeRoxo_7
+  - first:
+      213: 4707270048189340188
+    second: LogoRivalsArenaRosaeRoxo_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LogoRivalsArenaRosaeRoxo_0
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 0
+        width: 803
+        height: 868
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1fadde95570caff0800000000000000
+      internalID: -23635833724752101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoRivalsArenaRosaeRoxo_1
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 661
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 861727e1c67222d70800000000000000
+      internalID: 9016812749269922152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoRivalsArenaRosaeRoxo_2
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 220
+        width: 543
+        height: 578
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e15dfc3f928ff4a90800000000000000
+      internalID: -7327365209640676066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoRivalsArenaRosaeRoxo_3
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 223
+        width: 8
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21c1c16bccdc5c30800000000000000
+      internalID: 4349594106209616172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoRivalsArenaRosaeRoxo_4
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 499
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86250f5b9132664b0800000000000000
+      internalID: -5447628105924455832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoRivalsArenaRosaeRoxo_5
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 430
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370df7f7490aa7b60800000000000000
+      internalID: 7744679068871676019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoRivalsArenaRosaeRoxo_6
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 249
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61aa05f1124163fc0800000000000000
+      internalID: -3515600326624237034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoRivalsArenaRosaeRoxo_7
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 33
+        width: 44
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 072a02aa6af200f50800000000000000
+      internalID: 6845523826468495984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoRivalsArenaRosaeRoxo_8
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 39
+        width: 164
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a592c2b25935140800000000000000
+      internalID: 4707270048189340188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LogoRivalsArenaRosaeRoxo_0: -23635833724752101
+      LogoRivalsArenaRosaeRoxo_1: 9016812749269922152
+      LogoRivalsArenaRosaeRoxo_2: -7327365209640676066
+      LogoRivalsArenaRosaeRoxo_3: 4349594106209616172
+      LogoRivalsArenaRosaeRoxo_4: -5447628105924455832
+      LogoRivalsArenaRosaeRoxo_5: 7744679068871676019
+      LogoRivalsArenaRosaeRoxo_6: -3515600326624237034
+      LogoRivalsArenaRosaeRoxo_7: 6845523826468495984
+      LogoRivalsArenaRosaeRoxo_8: 4707270048189340188
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

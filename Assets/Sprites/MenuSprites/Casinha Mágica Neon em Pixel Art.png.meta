@@ -1,0 +1,884 @@
+fileFormatVersion: 2
+guid: 7cb2c722d323034438309dca1da13a01
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5176871581390415765
+    second: "Casinha M\xE1gica Neon em Pixel Art_0"
+  - first:
+      213: -8346279113660216646
+    second: "Casinha M\xE1gica Neon em Pixel Art_1"
+  - first:
+      213: -2771933897647470
+    second: "Casinha M\xE1gica Neon em Pixel Art_2"
+  - first:
+      213: 411957296175419005
+    second: "Casinha M\xE1gica Neon em Pixel Art_3"
+  - first:
+      213: -5313744928885624219
+    second: "Casinha M\xE1gica Neon em Pixel Art_4"
+  - first:
+      213: 71998769315707165
+    second: "Casinha M\xE1gica Neon em Pixel Art_5"
+  - first:
+      213: 4555021152792207423
+    second: "Casinha M\xE1gica Neon em Pixel Art_6"
+  - first:
+      213: 5036009537882722903
+    second: "Casinha M\xE1gica Neon em Pixel Art_7"
+  - first:
+      213: -1635237509554160771
+    second: "Casinha M\xE1gica Neon em Pixel Art_8"
+  - first:
+      213: -8251170193893353294
+    second: "Casinha M\xE1gica Neon em Pixel Art_9"
+  - first:
+      213: -6163146210579769379
+    second: "Casinha M\xE1gica Neon em Pixel Art_10"
+  - first:
+      213: 1232078788204043707
+    second: "Casinha M\xE1gica Neon em Pixel Art_11"
+  - first:
+      213: 7768025231650824454
+    second: "Casinha M\xE1gica Neon em Pixel Art_12"
+  - first:
+      213: 4562668402531513910
+    second: "Casinha M\xE1gica Neon em Pixel Art_13"
+  - first:
+      213: 8014026453851119360
+    second: "Casinha M\xE1gica Neon em Pixel Art_14"
+  - first:
+      213: 4990706401769849610
+    second: "Casinha M\xE1gica Neon em Pixel Art_15"
+  - first:
+      213: -3746457610840699189
+    second: "Casinha M\xE1gica Neon em Pixel Art_16"
+  - first:
+      213: -8166176345313610703
+    second: "Casinha M\xE1gica Neon em Pixel Art_17"
+  - first:
+      213: -5924501272771798231
+    second: "Casinha M\xE1gica Neon em Pixel Art_18"
+  - first:
+      213: -7195091563590336892
+    second: "Casinha M\xE1gica Neon em Pixel Art_19"
+  - first:
+      213: 8973436999388477932
+    second: "Casinha M\xE1gica Neon em Pixel Art_20"
+  - first:
+      213: -7246504879728055715
+    second: "Casinha M\xE1gica Neon em Pixel Art_21"
+  - first:
+      213: -623943177796867817
+    second: "Casinha M\xE1gica Neon em Pixel Art_22"
+  - first:
+      213: 4746179381970285291
+    second: "Casinha M\xE1gica Neon em Pixel Art_23"
+  - first:
+      213: -4607803336801271773
+    second: "Casinha M\xE1gica Neon em Pixel Art_24"
+  - first:
+      213: -4047722311689397652
+    second: "Casinha M\xE1gica Neon em Pixel Art_25"
+  - first:
+      213: -3014795998717511520
+    second: "Casinha M\xE1gica Neon em Pixel Art_26"
+  - first:
+      213: -6983539046046395528
+    second: "Casinha M\xE1gica Neon em Pixel Art_27"
+  - first:
+      213: 4359733789043009081
+    second: "Casinha M\xE1gica Neon em Pixel Art_28"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_0"
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 1170
+        width: 90
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59727986641f7d740800000000000000
+      internalID: 5176871581390415765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_1"
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 1203
+        width: 98
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba450add5f0c2c80800000000000000
+      internalID: -8346279113660216646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_2"
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1186
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a90b8d0f626fff0800000000000000
+      internalID: -2771933897647470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_3"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 1261
+        height: 1132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e8a2d6af097b500800000000000000
+      internalID: 411957296175419005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_4"
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 1135
+        width: 88
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5623dbef329c146b0800000000000000
+      internalID: -5313744928885624219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_5"
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 1177
+        width: 43
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19f35dcf7acff000800000000000000
+      internalID: 71998769315707165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_6"
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 1069
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30e19cda9fa63f30800000000000000
+      internalID: 4555021152792207423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_7"
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 713
+        width: 307
+        height: 383
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7529af62eff73e540800000000000000
+      internalID: 5036009537882722903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_8"
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1022
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b31af16287e49e0800000000000000
+      internalID: -1635237509554160771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_9"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 783
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b812bbdc64fd7d80800000000000000
+      internalID: -8251170193893353294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_10"
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 507
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7199bdc2b187aa0800000000000000
+      internalID: -6163146210579769379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_11"
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 501
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd123a4129391110800000000000000
+      internalID: 1232078788204043707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_12"
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 345
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 601a1da9ac19dcb60800000000000000
+      internalID: 7768025231650824454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_13"
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 240
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6363ac0fcbad15f30800000000000000
+      internalID: 4562668402531513910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_14"
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 145
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f1162899a873f60800000000000000
+      internalID: 8014026453851119360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_15"
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 124
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0382cfc70d824540800000000000000
+      internalID: 4990706401769849610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_16"
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 130
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce08cb07a8e10cc0800000000000000
+      internalID: -3746457610840699189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_17"
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 106
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134726451e9ebae80800000000000000
+      internalID: -8166176345313610703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_18"
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 99
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92b56155b71f7cda0800000000000000
+      internalID: -5924501272771798231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_19"
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 72
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48eb9c91856e52c90800000000000000
+      internalID: -7195091563590336892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_20"
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 70
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce9b5ea586d088c70800000000000000
+      internalID: 8973436999388477932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_21"
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 47
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5aacac943e3f6b90800000000000000
+      internalID: -7246504879728055715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_22"
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 47
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719a36f4cfe4757f0800000000000000
+      internalID: -623943177796867817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_23"
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 55
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be23f966001ddd140800000000000000
+      internalID: 4746179381970285291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_24"
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 33
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 320c913474bcd00c0800000000000000
+      internalID: -4607803336801271773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_25"
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 47
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a9456d00a93d7c0800000000000000
+      internalID: -4047722311689397652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_26"
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 17
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a87c22230b4926d0800000000000000
+      internalID: -3014795998717511520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_27"
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 17
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 873955dec3c751f90800000000000000
+      internalID: -6983539046046395528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Casinha M\xE1gica Neon em Pixel Art_28"
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 17
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9362d2348c2e08c30800000000000000
+      internalID: 4359733789043009081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Casinha M\xE1gica Neon em Pixel Art_0": 5176871581390415765
+      "Casinha M\xE1gica Neon em Pixel Art_1": -8346279113660216646
+      "Casinha M\xE1gica Neon em Pixel Art_10": -6163146210579769379
+      "Casinha M\xE1gica Neon em Pixel Art_11": 1232078788204043707
+      "Casinha M\xE1gica Neon em Pixel Art_12": 7768025231650824454
+      "Casinha M\xE1gica Neon em Pixel Art_13": 4562668402531513910
+      "Casinha M\xE1gica Neon em Pixel Art_14": 8014026453851119360
+      "Casinha M\xE1gica Neon em Pixel Art_15": 4990706401769849610
+      "Casinha M\xE1gica Neon em Pixel Art_16": -3746457610840699189
+      "Casinha M\xE1gica Neon em Pixel Art_17": -8166176345313610703
+      "Casinha M\xE1gica Neon em Pixel Art_18": -5924501272771798231
+      "Casinha M\xE1gica Neon em Pixel Art_19": -7195091563590336892
+      "Casinha M\xE1gica Neon em Pixel Art_2": -2771933897647470
+      "Casinha M\xE1gica Neon em Pixel Art_20": 8973436999388477932
+      "Casinha M\xE1gica Neon em Pixel Art_21": -7246504879728055715
+      "Casinha M\xE1gica Neon em Pixel Art_22": -623943177796867817
+      "Casinha M\xE1gica Neon em Pixel Art_23": 4746179381970285291
+      "Casinha M\xE1gica Neon em Pixel Art_24": -4607803336801271773
+      "Casinha M\xE1gica Neon em Pixel Art_25": -4047722311689397652
+      "Casinha M\xE1gica Neon em Pixel Art_26": -3014795998717511520
+      "Casinha M\xE1gica Neon em Pixel Art_27": -6983539046046395528
+      "Casinha M\xE1gica Neon em Pixel Art_28": 4359733789043009081
+      "Casinha M\xE1gica Neon em Pixel Art_3": 411957296175419005
+      "Casinha M\xE1gica Neon em Pixel Art_4": -5313744928885624219
+      "Casinha M\xE1gica Neon em Pixel Art_5": 71998769315707165
+      "Casinha M\xE1gica Neon em Pixel Art_6": 4555021152792207423
+      "Casinha M\xE1gica Neon em Pixel Art_7": 5036009537882722903
+      "Casinha M\xE1gica Neon em Pixel Art_8": -1635237509554160771
+      "Casinha M\xE1gica Neon em Pixel Art_9": -8251170193893353294
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

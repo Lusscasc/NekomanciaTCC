@@ -1,0 +1,494 @@
+fileFormatVersion: 2
+guid: b5d1843bb0fbd044086935caebf07bb6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3058579677015559965
+    second: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_0
+  - first:
+      213: -2346249610280598295
+    second: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_1
+  - first:
+      213: 7052377111489111457
+    second: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_2
+  - first:
+      213: 5615759857956252930
+    second: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_3
+  - first:
+      213: 9175169279698590480
+    second: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_4
+  - first:
+      213: 3905572400159339128
+    second: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_5
+  - first:
+      213: -1972508440431093370
+    second: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_6
+  - first:
+      213: -6293715862572150404
+    second: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_7
+  - first:
+      213: -4978514692217070330
+    second: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_8
+  - first:
+      213: -2641987671501019373
+    second: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_9
+  - first:
+      213: -7737543132218493706
+    second: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_10
+  - first:
+      213: 9004337014250513197
+    second: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_11
+  - first:
+      213: -6883932607941483479
+    second: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_12
+  - first:
+      213: 8302639484500235852
+    second: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 0
+        width: 872
+        height: 486
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1fcdbdd202427a20800000000000000
+      internalID: 3058579677015559965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_1
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 481
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e483d01962707fd0800000000000000
+      internalID: -2346249610280598295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_2
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 458
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a567682e931fd160800000000000000
+      internalID: 7052377111489111457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_3
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 480
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d616556df2fed40800000000000000
+      internalID: 5615759857956252930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_4
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 467
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01bd28609dfb45f70800000000000000
+      internalID: 9175169279698590480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_5
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 260
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8723114c761633630800000000000000
+      internalID: 3905572400159339128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_6
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 45
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68915a3360e30a4e0800000000000000
+      internalID: -1972508440431093370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_7
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 25
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c71552eb4ca38a8a0800000000000000
+      internalID: -6293715862572150404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_8
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 35
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d9655c343c8eab0800000000000000
+      internalID: -4978514692217070330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_9
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 21
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 317683be536c55bd0800000000000000
+      internalID: -2641987671501019373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_10
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 17
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f47ad93489be9490800000000000000
+      internalID: -7737543132218493706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_11
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 25
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d23ad44bec4d5fc70800000000000000
+      internalID: 9004337014250513197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_12
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 18
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9246be504cb5770a0800000000000000
+      internalID: -6883932607941483479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_13
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 8
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46d4c33f96e83370800000000000000
+      internalID: 8302639484500235852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_0: 3058579677015559965
+      Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_1: -2346249610280598295
+      Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_10: -7737543132218493706
+      Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_11: 9004337014250513197
+      Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_12: -6883932607941483479
+      Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_13: 8302639484500235852
+      Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_2: 7052377111489111457
+      Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_3: 5615759857956252930
+      Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_4: 9175169279698590480
+      Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_5: 3905572400159339128
+      Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_6: -1972508440431093370
+      Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_7: -6293715862572150404
+      Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_8: -4978514692217070330
+      Logo Pixel Art NEKOMANCIA com Gatos e Estrela 1_9: -2641987671501019373
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

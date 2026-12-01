@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81ab250031d3e504691b1b8643aceacc, type: 3}
+  m_Name: "Gato Guarda de Papel\xE3o"
+  m_EditorClassIdentifier: Assembly-CSharp::Nekomancia.Data.CardData
+  cardId: guarda_papelao
+  cardName: "Gato Guarda de Papel\xE3o"
+  efeitoDescricao: "Taunt: gatos inimigos nas pistas adjacentes s\xE3o obrigados
+    a mudar o alvo de ataque para este gato"
+  tipo: 0
+  deckOrigem: 1
+  atk: 1
+  def: 2
+  hp: 10
+  custoCompraMP: 0
+  arte: {fileID: 21300000, guid: ef46b28ebcdd25844a116bde39b9e537, type: 3}

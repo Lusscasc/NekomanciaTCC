@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81ab250031d3e504691b1b8643aceacc, type: 3}
+  m_Name: Zoomies Astral
+  m_EditorClassIdentifier: Assembly-CSharp::Nekomancia.Data.CardData
+  cardId: zoado_noturno
+  cardName: O Zoado Noturno
+  efeitoDescricao: 'Escolha uma pista: o gato ali pode atacar duas vezes neste turno'
+  tipo: 1
+  deckOrigem: 0
+  atk: 0
+  def: 0
+  hp: 0
+  custoCompraMP: 2
+  arte: {fileID: 0}

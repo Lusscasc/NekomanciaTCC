@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0f7982b9b78bde43a997717b83c6a37, type: 3}
+  m_Name: Deck_CultoDaErvaMistica
+  m_EditorClassIdentifier: Assembly-CSharp::Nekomancia.Data.DeckData
+  deckName: Deck_CultoDaErvaMistica
+  origem: 0
+  cartas:
+  - carta: {fileID: 11400000, guid: 69f0efabb67c3984ea36cb0fdced114f, type: 2}
+    copias: 1
+  - carta: {fileID: 11400000, guid: 18f7cc7d1364aae4a9c5f1b59a9dcc30, type: 2}
+    copias: 1
+  - carta: {fileID: 11400000, guid: 01309f1f128441140a7f845b7234c9ed, type: 2}
+    copias: 1
+  - carta: {fileID: 11400000, guid: c0cdbc60d5d7cb2459a3a081dd738636, type: 2}
+    copias: 1
+  - carta: {fileID: 11400000, guid: 735830b891cf3c447b913ccdd9943c76, type: 2}
+    copias: 1
+  - carta: {fileID: 11400000, guid: e566f803faef59b40bf7f19759a04237, type: 2}
+    copias: 1

@@ -1,0 +1,2262 @@
+fileFormatVersion: 2
+guid: ff852f27f06bdd946ac6304f3087fbb6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6178480257922312946
+    second: NEKOMANCIA em Pixel Art Brilhante_0
+  - first:
+      213: 3988838522765749375
+    second: NEKOMANCIA em Pixel Art Brilhante_1
+  - first:
+      213: -1936651356145491298
+    second: NEKOMANCIA em Pixel Art Brilhante_2
+  - first:
+      213: 5509159607008990432
+    second: NEKOMANCIA em Pixel Art Brilhante_3
+  - first:
+      213: -1362919990538620467
+    second: NEKOMANCIA em Pixel Art Brilhante_4
+  - first:
+      213: 234055135447226073
+    second: NEKOMANCIA em Pixel Art Brilhante_5
+  - first:
+      213: 1278719260813822336
+    second: NEKOMANCIA em Pixel Art Brilhante_6
+  - first:
+      213: -762605280975801358
+    second: NEKOMANCIA em Pixel Art Brilhante_7
+  - first:
+      213: 7986837898452535502
+    second: NEKOMANCIA em Pixel Art Brilhante_8
+  - first:
+      213: 3633542343785835814
+    second: NEKOMANCIA em Pixel Art Brilhante_9
+  - first:
+      213: -203350532197989363
+    second: NEKOMANCIA em Pixel Art Brilhante_10
+  - first:
+      213: 141046354667673674
+    second: NEKOMANCIA em Pixel Art Brilhante_11
+  - first:
+      213: -3415945447187244794
+    second: NEKOMANCIA em Pixel Art Brilhante_12
+  - first:
+      213: 1426814079419538692
+    second: NEKOMANCIA em Pixel Art Brilhante_13
+  - first:
+      213: 4618054284162253296
+    second: NEKOMANCIA em Pixel Art Brilhante_14
+  - first:
+      213: -7118442990056470353
+    second: NEKOMANCIA em Pixel Art Brilhante_15
+  - first:
+      213: 6266570221363822676
+    second: NEKOMANCIA em Pixel Art Brilhante_16
+  - first:
+      213: 5280448067548660573
+    second: NEKOMANCIA em Pixel Art Brilhante_17
+  - first:
+      213: 7601663382442346822
+    second: NEKOMANCIA em Pixel Art Brilhante_18
+  - first:
+      213: -6269075623669040094
+    second: NEKOMANCIA em Pixel Art Brilhante_19
+  - first:
+      213: -5897855229103980147
+    second: NEKOMANCIA em Pixel Art Brilhante_20
+  - first:
+      213: 2664319390908035428
+    second: NEKOMANCIA em Pixel Art Brilhante_21
+  - first:
+      213: 6312412300153549452
+    second: NEKOMANCIA em Pixel Art Brilhante_22
+  - first:
+      213: 4474595207271094399
+    second: NEKOMANCIA em Pixel Art Brilhante_23
+  - first:
+      213: -2514207408878990753
+    second: NEKOMANCIA em Pixel Art Brilhante_24
+  - first:
+      213: 4702266084963170361
+    second: NEKOMANCIA em Pixel Art Brilhante_25
+  - first:
+      213: 3230074394831982504
+    second: NEKOMANCIA em Pixel Art Brilhante_26
+  - first:
+      213: 6378138470613910281
+    second: NEKOMANCIA em Pixel Art Brilhante_27
+  - first:
+      213: -5691838358117710535
+    second: NEKOMANCIA em Pixel Art Brilhante_28
+  - first:
+      213: 2017231542493207049
+    second: NEKOMANCIA em Pixel Art Brilhante_29
+  - first:
+      213: 5212014635530131578
+    second: NEKOMANCIA em Pixel Art Brilhante_30
+  - first:
+      213: -925208356701235379
+    second: NEKOMANCIA em Pixel Art Brilhante_31
+  - first:
+      213: 5671829206657491009
+    second: NEKOMANCIA em Pixel Art Brilhante_32
+  - first:
+      213: -8697668262533194279
+    second: NEKOMANCIA em Pixel Art Brilhante_33
+  - first:
+      213: -790852681331247795
+    second: NEKOMANCIA em Pixel Art Brilhante_34
+  - first:
+      213: 3602905226385525761
+    second: NEKOMANCIA em Pixel Art Brilhante_35
+  - first:
+      213: -5244693705390456285
+    second: NEKOMANCIA em Pixel Art Brilhante_36
+  - first:
+      213: -4244329235823861558
+    second: NEKOMANCIA em Pixel Art Brilhante_37
+  - first:
+      213: 800707208044305783
+    second: NEKOMANCIA em Pixel Art Brilhante_38
+  - first:
+      213: -8644492230204966335
+    second: NEKOMANCIA em Pixel Art Brilhante_39
+  - first:
+      213: -2299154382544302577
+    second: NEKOMANCIA em Pixel Art Brilhante_40
+  - first:
+      213: 6216624006110476904
+    second: NEKOMANCIA em Pixel Art Brilhante_41
+  - first:
+      213: 9150520965739946198
+    second: NEKOMANCIA em Pixel Art Brilhante_42
+  - first:
+      213: -1892916641340828142
+    second: NEKOMANCIA em Pixel Art Brilhante_43
+  - first:
+      213: -4963183918380850673
+    second: NEKOMANCIA em Pixel Art Brilhante_44
+  - first:
+      213: -6632565591032430848
+    second: NEKOMANCIA em Pixel Art Brilhante_45
+  - first:
+      213: 596404284023467281
+    second: NEKOMANCIA em Pixel Art Brilhante_46
+  - first:
+      213: 3926954590187927542
+    second: NEKOMANCIA em Pixel Art Brilhante_47
+  - first:
+      213: -8580013007767855777
+    second: NEKOMANCIA em Pixel Art Brilhante_48
+  - first:
+      213: 8796386095447856614
+    second: NEKOMANCIA em Pixel Art Brilhante_49
+  - first:
+      213: -343862002763799955
+    second: NEKOMANCIA em Pixel Art Brilhante_50
+  - first:
+      213: -8937761546322116886
+    second: NEKOMANCIA em Pixel Art Brilhante_51
+  - first:
+      213: 4827199164835801026
+    second: NEKOMANCIA em Pixel Art Brilhante_52
+  - first:
+      213: -4870314889225264360
+    second: NEKOMANCIA em Pixel Art Brilhante_53
+  - first:
+      213: 348201253752589781
+    second: NEKOMANCIA em Pixel Art Brilhante_54
+  - first:
+      213: 2424476322396566193
+    second: NEKOMANCIA em Pixel Art Brilhante_55
+  - first:
+      213: 5055352089131491073
+    second: NEKOMANCIA em Pixel Art Brilhante_56
+  - first:
+      213: 5945631928442605376
+    second: NEKOMANCIA em Pixel Art Brilhante_57
+  - first:
+      213: 3834733360812708235
+    second: NEKOMANCIA em Pixel Art Brilhante_58
+  - first:
+      213: -630332567119297858
+    second: NEKOMANCIA em Pixel Art Brilhante_59
+  - first:
+      213: 4125393796315258463
+    second: NEKOMANCIA em Pixel Art Brilhante_60
+  - first:
+      213: 8476317871586990484
+    second: NEKOMANCIA em Pixel Art Brilhante_61
+  - first:
+      213: -2871449002460129111
+    second: NEKOMANCIA em Pixel Art Brilhante_62
+  - first:
+      213: -6629793556520465531
+    second: NEKOMANCIA em Pixel Art Brilhante_63
+  - first:
+      213: 8445371880659871646
+    second: NEKOMANCIA em Pixel Art Brilhante_64
+  - first:
+      213: -5491838556848366485
+    second: NEKOMANCIA em Pixel Art Brilhante_65
+  - first:
+      213: -2383504830122687455
+    second: NEKOMANCIA em Pixel Art Brilhante_66
+  - first:
+      213: -2315301990777828554
+    second: NEKOMANCIA em Pixel Art Brilhante_67
+  - first:
+      213: 1113341094692195499
+    second: NEKOMANCIA em Pixel Art Brilhante_68
+  - first:
+      213: 8495191521408412288
+    second: NEKOMANCIA em Pixel Art Brilhante_69
+  - first:
+      213: 5137345621010568057
+    second: NEKOMANCIA em Pixel Art Brilhante_70
+  - first:
+      213: 4861514313208459331
+    second: NEKOMANCIA em Pixel Art Brilhante_71
+  - first:
+      213: 4672636954771391147
+    second: NEKOMANCIA em Pixel Art Brilhante_72
+  - first:
+      213: -826368997073147118
+    second: NEKOMANCIA em Pixel Art Brilhante_73
+  - first:
+      213: -7737043610494508464
+    second: NEKOMANCIA em Pixel Art Brilhante_74
+  - first:
+      213: 6226361064662883032
+    second: NEKOMANCIA em Pixel Art Brilhante_75
+  - first:
+      213: -5620170372057048005
+    second: NEKOMANCIA em Pixel Art Brilhante_76
+  - first:
+      213: -1469012008611503511
+    second: NEKOMANCIA em Pixel Art Brilhante_77
+  - first:
+      213: -2565085305975662183
+    second: NEKOMANCIA em Pixel Art Brilhante_78
+  - first:
+      213: 1305660269322251575
+    second: NEKOMANCIA em Pixel Art Brilhante_79
+  - first:
+      213: -5680506034161388335
+    second: NEKOMANCIA em Pixel Art Brilhante_80
+  - first:
+      213: -8795424657468298930
+    second: NEKOMANCIA em Pixel Art Brilhante_81
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 2167
+        height: 689
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05d6ceb0f0a14aa0800000000000000
+      internalID: -6178480257922312946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_1
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 694
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ca8dfa0833b5730800000000000000
+      internalID: 3988838522765749375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_2
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 675
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e926b273ad1af15e0800000000000000
+      internalID: -1936651356145491298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_3
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 677
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e493ba4977747c40800000000000000
+      internalID: 5509159607008990432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_4
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 661
+        width: 13
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1baaa5d7fe51de0800000000000000
+      internalID: -1362919990538620467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_5
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 677
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d61036d7e78f3300800000000000000
+      internalID: 234055135447226073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_6
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 679
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089024c846ceeb110800000000000000
+      internalID: 1278719260813822336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_7
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 678
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3b993998eaa65f0800000000000000
+      internalID: -762605280975801358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_8
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 657
+        width: 49
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec804e7a0c2f6de60800000000000000
+      internalID: 7986837898452535502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_9
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 677
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62de1b5a28fec6230800000000000000
+      internalID: 3633542343785835814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_10
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 673
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04c373b4cd8d2df0800000000000000
+      internalID: -203350532197989363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_11
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 677
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4894da89e815f100800000000000000
+      internalID: 141046354667673674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_12
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 667
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6099a48d6bf1890d0800000000000000
+      internalID: -3415945447187244794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_13
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 661
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40dd35c78df0dc310800000000000000
+      internalID: 1426814079419538692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_14
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 659
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f146f867ef961040800000000000000
+      internalID: 4618054284162253296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_15
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 659
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa880dfc0d5363d90800000000000000
+      internalID: -7118442990056470353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_16
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 645
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4508e642a6457f650800000000000000
+      internalID: 6266570221363822676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_17
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 649
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53c2295a8be74940800000000000000
+      internalID: 5280448067548660573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_18
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 645
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649029c22988e7960800000000000000
+      internalID: 7601663382442346822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_19
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 642
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c752d6fe4cff8a0800000000000000
+      internalID: -6269075623669040094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_20
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 658
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81c394daeb962ea0800000000000000
+      internalID: -5897855229103980147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_21
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 644
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461324fae5099f420800000000000000
+      internalID: 2664319390908035428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_22
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 640
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82757ada813a9750800000000000000
+      internalID: 6312412300153549452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_23
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 609
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f781f0332a4f81e30800000000000000
+      internalID: 4474595207271094399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_24
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 596
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5acc16beadbb1dd0800000000000000
+      internalID: -2514207408878990753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_25
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 577
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938b891371ec14140800000000000000
+      internalID: 4702266084963170361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_26
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 586
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af8b066c8783dc20800000000000000
+      internalID: 3230074394831982504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_27
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 574
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903023d6523b38850800000000000000
+      internalID: 6378138470613910281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_28
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 93
+        width: 21
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93583718b278201b0800000000000000
+      internalID: -5691838358117710535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_29
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 138
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a55007665aefb10800000000000000
+      internalID: 2017231542493207049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_30
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 134
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7819e252bbc45840800000000000000
+      internalID: 5212014635530131578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_31
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 140
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d47999bc6eff823f0800000000000000
+      internalID: -925208356701235379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_32
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 116
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1406181ec9266be40800000000000000
+      internalID: 5671829206657491009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_33
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 112
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd15852cccab4780800000000000000
+      internalID: -8697668262533194279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_34
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 114
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d45f59b2da35605f0800000000000000
+      internalID: -790852681331247795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_35
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 130
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c8b12e637100230800000000000000
+      internalID: 3602905226385525761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_36
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 95
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 322897eccda1737b0800000000000000
+      internalID: -5244693705390456285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_37
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 99
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac0e9e42c0d1915c0800000000000000
+      internalID: -4244329235823861558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_38
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 112
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d5390a6feac1b00800000000000000
+      internalID: 800707208044305783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_39
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 111
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14a320bfd18980880800000000000000
+      internalID: -8644492230204966335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_40
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 109
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e0aa04543c710e0800000000000000
+      internalID: -2299154382544302577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_41
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 110
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a7162b892e54650800000000000000
+      internalID: 6216624006110476904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_42
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 110
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d0a1b8365e2dfe70800000000000000
+      internalID: 9150520965739946198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_43
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 114
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216547308520bb5e0800000000000000
+      internalID: -1892916641340828142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_44
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 112
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f026af5b58a3f1bb0800000000000000
+      internalID: -4963183918380850673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_45
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 111
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f780d5cb464f3a0800000000000000
+      internalID: -6632565591032430848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_46
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 101
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11d6db3598ad64800800000000000000
+      internalID: 596404284023467281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_47
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 95
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f7bd35d4685f7630800000000000000
+      internalID: 3926954590187927542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_48
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 100
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d14c7d0abade880800000000000000
+      internalID: -8580013007767855777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_49
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 88
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5da5e6c8a031a70800000000000000
+      internalID: 8796386095447856614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_50
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 106
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d626281945b5a3bf0800000000000000
+      internalID: -343862002763799955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_51
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 99
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeef2585a31b6f380800000000000000
+      internalID: -8937761546322116886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_52
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 95
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c7a9189018adf240800000000000000
+      internalID: 4827199164835801026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_53
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 99
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813ae6b896a296cb0800000000000000
+      internalID: -4870314889225264360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_54
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 95
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ddc448023f05d400800000000000000
+      internalID: 348201253752589781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_55
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 92
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2facaae5875a120800000000000000
+      internalID: 2424476322396566193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_56
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 73
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f163fc0f7382640800000000000000
+      internalID: 5055352089131491073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_57
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 85
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04fca04dcb0238250800000000000000
+      internalID: 5945631928442605376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_58
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 99
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b81d493aca5b73530800000000000000
+      internalID: 3834733360812708235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_59
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 96
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb28e7eaedb9047f0800000000000000
+      internalID: -630332567119297858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_60
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 94
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e98fbecc7504930800000000000000
+      internalID: 4125393796315258463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_61
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 84
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499dc3bd13ee1a570800000000000000
+      internalID: 8476317871586990484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_62
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 95
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8d6b988509628d0800000000000000
+      internalID: -2871449002460129111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_63
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 93
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58b8c61f2ed3ef3a0800000000000000
+      internalID: -6629793556520465531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_64
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 97
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97edcedafcf33570800000000000000
+      internalID: 8445371880659871646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_65
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 85
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c5247fde119c3b0800000000000000
+      internalID: -5491838556848366485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_66
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 81
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1240c104cf61ceed0800000000000000
+      internalID: -2383504830122687455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_67
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 85
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63bceeb3b156edfd0800000000000000
+      internalID: -2315301990777828554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_68
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 77
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac09fea3d1637f00800000000000000
+      internalID: 1113341094692195499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_69
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 79
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a6574edabf4e570800000000000000
+      internalID: 8495191521408412288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_70
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 78
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9735ebc9f948b4740800000000000000
+      internalID: 5137345621010568057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_71
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 79
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340744da281977340800000000000000
+      internalID: 4861514313208459331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_72
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 81
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2038dbd8a88d040800000000000000
+      internalID: 4672636954771391147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_73
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 63
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b2f0486c52884f0800000000000000
+      internalID: -826368997073147118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_74
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 65
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 052e4c034df70a490800000000000000
+      internalID: -7737043610494508464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_75
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 71
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dadd8e466a786650800000000000000
+      internalID: 6226361064662883032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_76
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 66
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c5d54d2d42102b0800000000000000
+      internalID: -5620170372057048005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_77
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 49
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962adef7c550d9be0800000000000000
+      internalID: -1469012008611503511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_78
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 57
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9991fbe218cf66cd0800000000000000
+      internalID: -2565085305975662183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_79
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 31
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d2b46e813ae1210800000000000000
+      internalID: 1305660269322251575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_80
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 33
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4f859cbd9ca21b0800000000000000
+      internalID: -5680506034161388335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NEKOMANCIA em Pixel Art Brilhante_81
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 33
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e49e3eacfdf50f580800000000000000
+      internalID: -8795424657468298930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NEKOMANCIA em Pixel Art Brilhante_0: -6178480257922312946
+      NEKOMANCIA em Pixel Art Brilhante_1: 3988838522765749375
+      NEKOMANCIA em Pixel Art Brilhante_10: -203350532197989363
+      NEKOMANCIA em Pixel Art Brilhante_11: 141046354667673674
+      NEKOMANCIA em Pixel Art Brilhante_12: -3415945447187244794
+      NEKOMANCIA em Pixel Art Brilhante_13: 1426814079419538692
+      NEKOMANCIA em Pixel Art Brilhante_14: 4618054284162253296
+      NEKOMANCIA em Pixel Art Brilhante_15: -7118442990056470353
+      NEKOMANCIA em Pixel Art Brilhante_16: 6266570221363822676
+      NEKOMANCIA em Pixel Art Brilhante_17: 5280448067548660573
+      NEKOMANCIA em Pixel Art Brilhante_18: 7601663382442346822
+      NEKOMANCIA em Pixel Art Brilhante_19: -6269075623669040094
+      NEKOMANCIA em Pixel Art Brilhante_2: -1936651356145491298
+      NEKOMANCIA em Pixel Art Brilhante_20: -5897855229103980147
+      NEKOMANCIA em Pixel Art Brilhante_21: 2664319390908035428
+      NEKOMANCIA em Pixel Art Brilhante_22: 6312412300153549452
+      NEKOMANCIA em Pixel Art Brilhante_23: 4474595207271094399
+      NEKOMANCIA em Pixel Art Brilhante_24: -2514207408878990753
+      NEKOMANCIA em Pixel Art Brilhante_25: 4702266084963170361
+      NEKOMANCIA em Pixel Art Brilhante_26: 3230074394831982504
+      NEKOMANCIA em Pixel Art Brilhante_27: 6378138470613910281
+      NEKOMANCIA em Pixel Art Brilhante_28: -5691838358117710535
+      NEKOMANCIA em Pixel Art Brilhante_29: 2017231542493207049
+      NEKOMANCIA em Pixel Art Brilhante_3: 5509159607008990432
+      NEKOMANCIA em Pixel Art Brilhante_30: 5212014635530131578
+      NEKOMANCIA em Pixel Art Brilhante_31: -925208356701235379
+      NEKOMANCIA em Pixel Art Brilhante_32: 5671829206657491009
+      NEKOMANCIA em Pixel Art Brilhante_33: -8697668262533194279
+      NEKOMANCIA em Pixel Art Brilhante_34: -790852681331247795
+      NEKOMANCIA em Pixel Art Brilhante_35: 3602905226385525761
+      NEKOMANCIA em Pixel Art Brilhante_36: -5244693705390456285
+      NEKOMANCIA em Pixel Art Brilhante_37: -4244329235823861558
+      NEKOMANCIA em Pixel Art Brilhante_38: 800707208044305783
+      NEKOMANCIA em Pixel Art Brilhante_39: -8644492230204966335
+      NEKOMANCIA em Pixel Art Brilhante_4: -1362919990538620467
+      NEKOMANCIA em Pixel Art Brilhante_40: -2299154382544302577
+      NEKOMANCIA em Pixel Art Brilhante_41: 6216624006110476904
+      NEKOMANCIA em Pixel Art Brilhante_42: 9150520965739946198
+      NEKOMANCIA em Pixel Art Brilhante_43: -1892916641340828142
+      NEKOMANCIA em Pixel Art Brilhante_44: -4963183918380850673
+      NEKOMANCIA em Pixel Art Brilhante_45: -6632565591032430848
+      NEKOMANCIA em Pixel Art Brilhante_46: 596404284023467281
+      NEKOMANCIA em Pixel Art Brilhante_47: 3926954590187927542
+      NEKOMANCIA em Pixel Art Brilhante_48: -8580013007767855777
+      NEKOMANCIA em Pixel Art Brilhante_49: 8796386095447856614
+      NEKOMANCIA em Pixel Art Brilhante_5: 234055135447226073
+      NEKOMANCIA em Pixel Art Brilhante_50: -343862002763799955
+      NEKOMANCIA em Pixel Art Brilhante_51: -8937761546322116886
+      NEKOMANCIA em Pixel Art Brilhante_52: 4827199164835801026
+      NEKOMANCIA em Pixel Art Brilhante_53: -4870314889225264360
+      NEKOMANCIA em Pixel Art Brilhante_54: 348201253752589781
+      NEKOMANCIA em Pixel Art Brilhante_55: 2424476322396566193
+      NEKOMANCIA em Pixel Art Brilhante_56: 5055352089131491073
+      NEKOMANCIA em Pixel Art Brilhante_57: 5945631928442605376
+      NEKOMANCIA em Pixel Art Brilhante_58: 3834733360812708235
+      NEKOMANCIA em Pixel Art Brilhante_59: -630332567119297858
+      NEKOMANCIA em Pixel Art Brilhante_6: 1278719260813822336
+      NEKOMANCIA em Pixel Art Brilhante_60: 4125393796315258463
+      NEKOMANCIA em Pixel Art Brilhante_61: 8476317871586990484
+      NEKOMANCIA em Pixel Art Brilhante_62: -2871449002460129111
+      NEKOMANCIA em Pixel Art Brilhante_63: -6629793556520465531
+      NEKOMANCIA em Pixel Art Brilhante_64: 8445371880659871646
+      NEKOMANCIA em Pixel Art Brilhante_65: -5491838556848366485
+      NEKOMANCIA em Pixel Art Brilhante_66: -2383504830122687455
+      NEKOMANCIA em Pixel Art Brilhante_67: -2315301990777828554
+      NEKOMANCIA em Pixel Art Brilhante_68: 1113341094692195499
+      NEKOMANCIA em Pixel Art Brilhante_69: 8495191521408412288
+      NEKOMANCIA em Pixel Art Brilhante_7: -762605280975801358
+      NEKOMANCIA em Pixel Art Brilhante_70: 5137345621010568057
+      NEKOMANCIA em Pixel Art Brilhante_71: 4861514313208459331
+      NEKOMANCIA em Pixel Art Brilhante_72: 4672636954771391147
+      NEKOMANCIA em Pixel Art Brilhante_73: -826368997073147118
+      NEKOMANCIA em Pixel Art Brilhante_74: -7737043610494508464
+      NEKOMANCIA em Pixel Art Brilhante_75: 6226361064662883032
+      NEKOMANCIA em Pixel Art Brilhante_76: -5620170372057048005
+      NEKOMANCIA em Pixel Art Brilhante_77: -1469012008611503511
+      NEKOMANCIA em Pixel Art Brilhante_78: -2565085305975662183
+      NEKOMANCIA em Pixel Art Brilhante_79: 1305660269322251575
+      NEKOMANCIA em Pixel Art Brilhante_8: 7986837898452535502
+      NEKOMANCIA em Pixel Art Brilhante_80: -5680506034161388335
+      NEKOMANCIA em Pixel Art Brilhante_81: -8795424657468298930
+      NEKOMANCIA em Pixel Art Brilhante_9: 3633542343785835814
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
